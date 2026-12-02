@@ -24,3 +24,13 @@
 3. 下载 → 校验 → 替换 → 按 `restart` 重启自身
 
 回滚:把 `version` 改回旧值并推送对应旧文件即可(同样走校验替换)。
+# Unified Clash Controls (2026-12-02)
+
+The Clash home card now uses the shared five-target layout: colored status and
+on/off buttons, Chinese live mode, core/API health, agent counts and rule/global/
+direct controls. `/clash mode rule|global|direct` shares the button handler.
+GLOBAL is available through the dedicated global-node selector. Each write is
+validated and read back; unavailable cores are not started by mode controls.
+Rule/group hot reloads preserve the current mode, while core restarts still use
+the startup configuration. Base subscriptions and existing on/off semantics are
+preserved. Install all three manifest modules together; only the butler restarts.
