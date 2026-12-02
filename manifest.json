@@ -1,5 +1,5 @@
 {
-  "version": "2026-12-02.2",
+  "version": "2026-12-02.3",
   "updated": "2026-12-02",
   "restart": "bot",
   "files": [
@@ -13,7 +13,7 @@
     },
     {
       "path": "feishu-bot.py",
-      "sha256": "ca794da4a152cb222a80c06b581ffdfedb41f83bac00fb6fa39a0db0e37b8a5e"
+      "sha256": "6f599d6c6acd5e2675a1cb70e77b2c86d6f44139eeeff837e0141bc75e5f5654"
     }
   ]
 }
